@@ -1,0 +1,51 @@
+[font]
+normal = {family = "IosevkaTerm Nerd Font", style = "Regular"}
+bold = {family = "IosevkaTerm Nerd Font", style = "Regular"}
+italic = {family = "IosevkaTerm Nerd Font", style = "Regular"}
+bold_italic = {family = "IosevkaTerm Nerd Font", style = "Regular"}
+
+[window]
+opacity = 0.95
+
+[colors.primary]
+background = "#05070A"
+foreground = "#E6F2EF"
+
+[colors.cursor]
+text = "#05070A"
+cursor = "#39FF14"
+
+[colors.selection]
+text = "#FFFFFF"
+background = "#7A3FFF"
+
+[colors.normal]
+black   = "#05070A"
+red     = "#FF1744"
+green   = "#39FF14"
+yellow  = "#FFD60A"
+blue    = "#00B4FF"
+magenta = "#7A3FFF"
+cyan    = "#00F5FF"
+white   = "#E6F2EF"
+
+[colors.bright]
+black   = "#0B1117"
+red     = "#FF1744"
+green   = "#7CFC00"
+yellow  = "#FFB703"
+blue    = "#00F5FF"
+magenta = "#9D4EDD"
+cyan    = "#00F5FF"
+white   = "#FFFFFF"
+
+[colors.dim]
+black   = "#030406"
+red     = "#FF1744"
+green   = "#00C853"
+yellow  = "#FFD60A"
+blue    = "#00B4FF"
+magenta = "#7A3FFF"
+cyan    = "#00F5FF"
+white   = "#9AA7A3"
+

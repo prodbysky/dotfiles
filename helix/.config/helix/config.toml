@@ -1,0 +1,8 @@
+theme = "cell"
+
+[editor]
+scrolloff = 8
+mouse = false
+line-number = "relative"
+completion-trigger-len = 1
+true-color = true

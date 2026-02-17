@@ -1,0 +1,95 @@
+inherits = "default"
+
+"ui.background" = { fg = "fg", bg = "bg" }
+"ui.text" = { fg = "fg" }
+"ui.text.focus" = { fg = "fg_light" }
+
+"ui.cursor" = { fg = "bg", bg = "green" }
+"ui.cursor.primary" = { fg = "bg", bg = "green" }
+"ui.cursor.match" = { fg = "bg", bg = "yellow" }
+
+"ui.selection" = { bg = "purple" }
+"ui.selection.primary" = { bg = "purple" }
+
+"ui.linenr" = { fg = "comment" }
+"ui.linenr.selected" = { fg = "green", modifiers = ["bold"] }
+
+"ui.statusline" = { fg = "fg", bg = "bg_light" }
+"ui.statusline.inactive" = { fg = "fg_dark", bg = "bg_dark" }
+
+"ui.menu" = { fg = "fg", bg = "bg_dark" }
+"ui.menu.selected" = { fg = "bg", bg = "green" }
+
+"ui.popup" = { fg = "fg", bg = "bg_dark" }
+"ui.help" = { fg = "fg", bg = "bg_dark" }
+
+"ui.virtual" = { fg = "comment" }
+
+"diagnostic.error" = { fg = "red" }
+"diagnostic.warning" = { fg = "orange" }
+"diagnostic.info" = { fg = "cyan" }
+"diagnostic.hint" = { fg = "green" }
+
+"diagnostic.unnecessary" = { fg = "fg_dark" }
+"diagnostic.deprecated" = { fg = "red", modifiers = ["crossed_out"] }
+
+"comment" = { fg = "comment", modifiers = ["italic"] }
+
+"string" = { fg = "lime" }
+"constant.character" = { fg = "lime" }
+
+"constant.numeric" = { fg = "gold" }
+"constant.builtin.boolean" = { fg = "gold" }
+
+"variable" = { fg = "fg" }
+"variable.builtin" = { fg = "red" }
+"variable.parameter" = { fg = "lime" }
+"variable.other.member" = { fg = "emerald" }
+
+"function" = { fg = "cyan", modifiers = ["bold"] }
+"function.builtin" = { fg = "cyan" }
+"constructor" = { fg = "green" }
+
+"keyword" = { fg = "violet", modifiers = ["bold"] }
+"keyword.control" = { fg = "purple" }
+"keyword.return" = { fg = "purple", modifiers = ["bold"] }
+
+"operator" = { fg = "emerald" }
+
+"type" = { fg = "green" }
+"type.builtin" = { fg = "green", modifiers = ["bold"] }
+
+"namespace" = { fg = "blue" }
+
+"attribute" = { fg = "orange" }
+"tag" = { fg = "purple" }
+
+"special" = { fg = "blue" }
+
+[palette]
+bg        = "#05070A"
+bg_dark   = "#030406"
+bg_light  = "#0B1117"
+
+fg        = "#E6F2EF"
+fg_dark   = "#9AA7A3"
+fg_light  = "#FFFFFF"
+
+green     = "#39FF14"
+lime      = "#7CFC00"
+emerald   = "#00C853"
+
+purple    = "#7A3FFF"
+violet    = "#9D4EDD"
+
+cyan      = "#00F5FF"
+blue      = "#00B4FF"
+
+yellow    = "#FFD60A"
+gold      = "#FFB703"
+
+red       = "#FF1744"
+orange    = "#FF6D00"
+
+comment   = "#3C4A44"
+
