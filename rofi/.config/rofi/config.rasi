@@ -167,4 +167,4 @@ configuration {
       sorting-method:    "name";
   }
 }
-@import "cell"
+@import "theme"

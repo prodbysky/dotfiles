@@ -7,45 +7,29 @@ bold_italic = {family = "IosevkaTerm Nerd Font", style = "Regular"}
 [window]
 opacity = 0.95
 
+# author: rexim
+# from: https://github.com/rexim/gruber-darker-theme
+
 [colors.primary]
-background = "#05070A"
-foreground = "#E6F2EF"
-
-[colors.cursor]
-text = "#05070A"
-cursor = "#39FF14"
-
-[colors.selection]
-text = "#FFFFFF"
-background = "#7A3FFF"
+background = "#181818"
+foreground = "#E4E4E4"
 
 [colors.normal]
-black   = "#05070A"
-red     = "#FF1744"
-green   = "#39FF14"
-yellow  = "#FFD60A"
-blue    = "#00B4FF"
-magenta = "#7A3FFF"
-cyan    = "#00F5FF"
-white   = "#E6F2EF"
+black   = "#181818"
+red     = "#F43841"
+green   = "#73D936"
+yellow  = "#FFDD33"
+blue    = "#96A6C8"
+magenta = "#9E95C7"
+cyan    = "#95A99F"
+white   = "#E4E4E4"
 
 [colors.bright]
-black   = "#0B1117"
-red     = "#FF1744"
-green   = "#7CFC00"
-yellow  = "#FFB703"
-blue    = "#00F5FF"
-magenta = "#9D4EDD"
-cyan    = "#00F5FF"
-white   = "#FFFFFF"
-
-[colors.dim]
-black   = "#030406"
-red     = "#FF1744"
-green   = "#00C853"
-yellow  = "#FFD60A"
-blue    = "#00B4FF"
-magenta = "#7A3FFF"
-cyan    = "#00F5FF"
-white   = "#9AA7A3"
-
+black   = "#52494E"
+red     = "#FF4F58"
+green   = "#73D936"
+yellow  = "#FFDD33"
+blue    = "#96A6C8"
+magenta = "#AFAFD7"
+cyan    = "#95A99F"
+white   = "#F5F5F5"

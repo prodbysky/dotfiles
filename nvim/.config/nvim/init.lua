@@ -11,8 +11,8 @@ vim.pack.add({
     {src = "https://github.com/nvim-treesitter/nvim-treesitter"},
     {src = "https://github.com/Airbus5717/c3.vim"}
 })
--- vim.cmd [[color gruber-darker]]
-vim.cmd [[color cell]]
+vim.cmd [[color gruber-darker]]
+-- vim.cmd [[color cell]]
 vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
 vim.api.nvim_set_hl(0, "NormalNC", { bg = "none" })
 vim.api.nvim_set_hl(0, "EndOfBuffer", { bg = "none" })
